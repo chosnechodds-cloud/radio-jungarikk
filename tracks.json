@@ -1,12 +1,10 @@
-{
-    "tracks":  [
-                   {
-                       "duration":  180,
-                       "name":  "Эта кыска больше не встанет",
-                       "file":  "Эта кыска больше не встанет.mp3"
-                   }
-               ],
-    "ads":  [
-
-            ]
-}
+[
+    {
+        "name":  "Эта кыска больше не встанет",
+        "url":  ""
+    },
+    {
+        "name":  "Гир Гир Хомяк _1_",
+        "url":  "https://raw.githubusercontent.com/chosnechodds-cloud/radio-jungarikk/main/music/Гир Гир Хомяк _1_.mp3"
+    }
+]
